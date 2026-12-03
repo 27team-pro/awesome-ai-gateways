@@ -111,6 +111,7 @@ AI gateways offered as part of a cloud, data, or developer platform.
 
 Hosted APIs for many models behind one key, and routers that pick a model for each request.
 
+- [11book](https://11book.ai/docs/api) - Hosted OpenAI-compatible API relay with Chat Completions and Responses endpoints, API-key authentication, prepaid USD billing, and per-request token and cost records (`Proprietary`).
 - [Amazon Bedrock Intelligent Prompt Routing](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html#prompt-routing-works) - Serverless Bedrock endpoint that routes each request between models in the same family based on predicted response quality (`Proprietary`).
 - [AnyAPI.ai](https://anyapi.ai) - Hosted API for 400+ models behind one OpenAI-compatible endpoint and an Anthropic Messages endpoint on the same host, with automatic provider failover, per-token billing, and a free tier of 100K tokens per day (`Proprietary`).
 - [Beiluo API](https://beiluoxi.xyz/help/_full.html) - Hosted gateway that routes model requests by API key group and accepts OpenAI-compatible requests and Anthropic Messages (`Proprietary`).
